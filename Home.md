@@ -7,9 +7,10 @@
 <img width="279" alt="image" src="https://user-images.githubusercontent.com/132222729/235371265-613854af-8934-4820-944a-1085cf19bdbe.png">
 
 
+***
 
-**Pull request workflow**
-
+### **Pull request workflow**
+This particular workflow is set up to trigger automatically for every pull request that is created for the main branch.
 
 <img width="1100" alt="image" src="https://user-images.githubusercontent.com/132222729/235375203-2d607842-3572-4fd3-a990-0fc27077a87c.png">
 
