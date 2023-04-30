@@ -7,3 +7,22 @@
 <img width="279" alt="image" src="https://user-images.githubusercontent.com/132222729/235371265-613854af-8934-4820-944a-1085cf19bdbe.png">
 
 
+
+**Pull request workflow**
+
+
+<img width="1100" alt="image" src="https://user-images.githubusercontent.com/132222729/235375203-2d607842-3572-4fd3-a990-0fc27077a87c.png">
+
+
+**Linting** 
+* For demonstration purposes, it is worth noting that three distinct linters were employed. However, it is customary to utilize only one lint tool in most circumstances.
+
+Github Advanced Security 
+* [CodeQL](https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/about-code-scanning-with-codeql)
+* [Depedency Review](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-dependency-review)
+
+SAST Provider Integration
+* [Veracode Actions](https://github.com/marketplace?type=actions&query=veracode+)
+* [Synopsys Actions](https://github.com/marketplace?type=actions&query=synopsys+)
+
+
